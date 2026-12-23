@@ -1,0 +1,34 @@
+.cta-section {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px 100px;
+}
+
+/* Plain video that blends into the white page */
+.cta-video {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #fff;
+  /* Hide the recorded play/progress bar strip at the bottom... */
+  clip-path: inset(0 0 23% 0);
+  transition: clip-path 0.45s ease;
+}
+
+/* ...and reveal it when the mouse is over the video */
+.cta-video:hover {
+  clip-path: inset(0 0 0 0 round 16px);
+}
+
+/* Touch screens have no hover, so always show the full video there */
+@media (hover: none) {
+  .cta-video {
+    clip-path: none;
+  }
+}
+
+@media (max-width: 900px) {
+  .cta-section {
+    padding: 0 12px 60px;
+  }
+}

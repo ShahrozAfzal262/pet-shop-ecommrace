@@ -1,0 +1,55 @@
+:root {
+  --green-900: #0b4012;
+  --green-800: #064010;
+  --green-700: #2c6b33;
+  --green-300: #a9e6ad;
+  --mint: #cdeec6;
+  --page-bg: #023a0b;
+  --orange: #ff6a0d;
+
+  font-family: 'Inter Tight', system-ui, 'Segoe UI', sans-serif;
+  color: var(--green-900);
+  -webkit-font-smoothing: antialiased;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+p {
+  margin: 0;
+}
+
+img {
+  display: block;
+}
+
+.page {
+  min-height: 100vh;
+  background: #fff;
+}
+
+/* Full-width green band around the hero */
+.hero-band {
+  background: var(--page-bg);
+  padding: 16px;
+}
+
+.frame {
+  max-width: 1600px;
+  margin: 0 auto;
+  background: var(--mint);
+  overflow: clip; /* clip (not hidden) so the sticky navbar keeps working */
+}
+
+@media (max-width: 900px) {
+  .hero-band {
+    padding: 0;
+  }
+}
